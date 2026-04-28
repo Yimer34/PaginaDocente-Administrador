@@ -15,7 +15,7 @@
         <span class="logo-icon">🏛️</span>
         <div>
             <h1>Tutor PHP para videos</h1>
-            <p>Creacion de videos mediante IA</p>
+            <p>Creacion de videos mediante IA vericacion </p>
         </div>
     </div>
 </header>
